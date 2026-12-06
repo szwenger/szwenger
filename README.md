@@ -1,48 +1,33 @@
-# Hey, I'm Simon 👋
+<div align="center">
 
-Computer Science student at **Johannes Gutenberg-Universität Mainz** (B.Sc. Informatik, Nebenfach Chemie), working as a **Werkstudent in Product Management** at C24 Bank. I enjoy building things that bridge theory and practice — from RL agents to full local AI stacks.
+# Simon Zwenger
 
----
+**Computer Science student (B.Sc., JGU Mainz) · Product Management working student**
 
-## 🛠️ Tech Stack
+Python · TypeScript · Local AI · Robotics · Frankfurt/Mainz, Germany
 
-**Languages**
-`Python`, `TypeScript`, `Haskell`, `Scala`, `HTML/CSS`, `MySQL`
+[GitHub](https://github.com/szwenger) · [Website](https://galuin.com)
 
-**Frameworks & Tools**
-`ROS 2`, `Pygame`, `Node.js`, `Git`, `Docker`, `Jira`, `Confluence`, `Zendesk`
+</div>
 
-**AI / ML**
-`LLM Workflows`, `Reinforcement Learning`, `RAG`, `LM Studio`, `Open-WebUI`
+## What teams can evaluate quickly
 
----
+| Role fit | Public proof | Momentum |
+|---|---|---|
+| Software / full-stack · Python · TypeScript · Astro | 6 repositories · 0 stars | 607 contributions · 63 active days (12 mo) |
 
-## 🧠 What I'm Into
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="stats"></picture>
 
-- **Local AI infrastructure** — self-hosted LLM stack with LM Studio, Open-WebUI, Kokoro TTS & Chatterbox TTS, connected across devices via Tailscale
-- **Robotics** — ROS 2, sensor fusion, autonomous navigation
-- **Product thinking** — 3+ years working in product management at a fintech startup
-- **Gaming & GPU compute** — AMD RX 6800 XT, running models locally on Vulkan
+## Selected work
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="projects"></picture>
 
-## 📍 Based in
+## Stack
 
-Frankfurt/Mainz area, Germany 🇩🇪
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack"></picture>
 
----
+## Activity
 
-## 🌐 Find me
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"><img src="assets/heatmap-light.svg" width="100%" alt="heatmap"></picture>
 
-[![Website](https://img.shields.io/badge/galuin.com-000?style=flat&logo=firefox&logoColor=white)](https://galuin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-szwenger-181717?style=flat&logo=github)](https://github.com/szwenger)
-
----
-
-*Languages: German (native) · Russian (native) · English (professional)*
-
-
-<!---
-szwenger/szwenger is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<sub>Languages: German (native) · Russian (native) · English (professional) · updated 2026-12-06</sub>

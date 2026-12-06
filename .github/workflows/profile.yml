@@ -1,0 +1,32 @@
+name: profile
+on:
+  schedule: [{cron: "17 4 * * *"}]
+  workflow_dispatch:
+  push: {branches: [main], paths: [scripts/**, templates/**]}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: render SVGs + README
+        run: python scripts/build.py --template ${{ vars.PROFILE_TEMPLATE || 'recruiter' }}
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+      - name: snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: szwenger
+          outputs: |
+            snake/snake.svg
+            snake/snake-dark.svg?palette=github-dark
+      - name: 3D contribution skyline
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}", USERNAME: szwenger}
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A README.md assets snake profile-3d-contrib
+          git diff --cached --quiet || git commit -m "chore: refresh profile" && git push

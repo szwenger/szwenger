@@ -21,13 +21,7 @@ I like building things that bridge theory and practice, from RL agents to full l
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="stack"></picture></p>
 
-<h2 align="center">Contribution city</h2>
-<p align="center"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
-<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution skyline"></picture></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" width="100%" alt="heatmap"></picture></p>
-
+<h2 align="center">Activity</h2>
 <p align="center"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="snake/snake-dark.svg">
 <img src="snake/snake.svg" width="100%" alt="contribution snake"></picture></p>

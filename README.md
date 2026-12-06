@@ -1,33 +1,37 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="hero"></picture></p>
 
-# Simon Zwenger
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"><img src="assets/typing-dark.svg" width="100%" alt="typing"></picture></p>
 
-**Computer Science student (B.Sc., JGU Mainz) · Product Management working student**
+<p align="center">
+Computer Science student at <b>Johannes Gutenberg-Universität Mainz</b> (B.Sc. Informatik, Nebenfach Chemie), working as a <b>Werkstudent in Product Management</b> at C24 Bank.<br>
+I like building things that bridge theory and practice, from RL agents to full local AI stacks.
+</p>
 
-Python · TypeScript · Local AI · Robotics · Frankfurt/Mainz, Germany
+<h2 align="center">What I'm into</h2>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/interests-light.svg"><img src="assets/interests-dark.svg" width="100%" alt="interests"></picture></p>
 
-[GitHub](https://github.com/szwenger) · [Website](https://galuin.com)
+<h2 align="center">Tech stack</h2>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg"><img src="assets/marquee-dark.svg" width="100%" alt="marquee"></picture></p>
 
-</div>
+<h2 align="center">By the numbers</h2>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-dark.svg" width="100%" alt="stats"></picture></p>
 
-## What teams can evaluate quickly
+<h2 align="center">Selected work</h2>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg"><img src="assets/projects-dark.svg" width="100%" alt="projects"></picture></p>
 
-| Role fit | Public proof | Momentum |
-|---|---|---|
-| Software / full-stack · Python · TypeScript · Astro | 6 repositories · 0 stars | 608 contributions · 64 active days (12 mo) |
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="stack"></picture></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="stats"></picture>
+<h2 align="center">Contribution city</h2>
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view.svg">
+<img src="profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution skyline"></picture></p>
 
-## Selected work
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" width="100%" alt="heatmap"></picture></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="projects"></picture>
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="snake/snake-dark.svg">
+<img src="snake/snake.svg" width="100%" alt="contribution snake"></picture></p>
 
-## Stack
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" width="100%" alt="footer"></picture></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack"></picture>
-
-## Activity
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"><img src="assets/heatmap-light.svg" width="100%" alt="heatmap"></picture>
-
-<sub>Languages: German (native) · Russian (native) · English (professional) · updated 2026-12-06</sub>
+<p align="center"><a href="https://github.com/szwenger">GitHub</a> · <a href="https://galuin.com">galuin.com</a> · <sub>updated 2026-12-06</sub></p>

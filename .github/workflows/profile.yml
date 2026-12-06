@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: render SVGs + README
-        run: python scripts/build.py --template ${{ vars.PROFILE_TEMPLATE || 'recruiter' }}
+        run: python scripts/build.py --template ${{ vars.PROFILE_TEMPLATE || 'ultimate' }}
         env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
       - name: snake
         uses: Platane/snk/svg-only@v3

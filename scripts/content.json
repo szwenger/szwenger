@@ -1,0 +1,30 @@
+{
+  "name": "Simon Zwenger",
+  "handle": "galuin",
+  "roles": [
+    "Computer Science student",
+    "Local AI infrastructure",
+    "RL agents & robotics",
+    "Product thinking"
+  ],
+  "tagline": "B.Sc. Informatik @ JGU Mainz · Product Management @ C24 Bank",
+  "location": "Frankfurt / Mainz, Germany",
+  "terminal": [
+    ["whoami", "simon zwenger — cs student, product working student"],
+    ["cat focus.txt", "local ai · robotics · reinforcement learning · product"],
+    ["uptime", "{contribs} contributions in the last 12 months"]
+  ],
+  "stack": [
+    ["Languages", ["Python", "TypeScript", "Haskell", "Scala", "HTML/CSS", "MySQL"]],
+    ["Frameworks & Tools", ["ROS 2", "Pygame", "Node.js", "Git", "Docker", "Jira", "Confluence", "Zendesk"]],
+    ["AI / ML", ["LLM Workflows", "Reinforcement Learning", "RAG", "LM Studio", "Open-WebUI"]]
+  ],
+  "interests": [
+    ["Local AI infrastructure", "Self-hosted LLM stack: LM Studio, Open-WebUI, Kokoro and Chatterbox TTS, linked across devices with Tailscale."],
+    ["Robotics", "ROS 2, sensor fusion and autonomous navigation."],
+    ["Product thinking", "3+ years in product management at a fintech startup."],
+    ["Gaming & GPU compute", "AMD RX 6800 XT, running models locally on Vulkan."]
+  ],
+  "spoken": "German (native) · Russian (native) · English (professional)",
+  "links": {"GitHub": "https://github.com/szwenger", "Website": "https://galuin.com"}
+}

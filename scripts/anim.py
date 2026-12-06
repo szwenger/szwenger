@@ -139,18 +139,14 @@ def stats(c, D, t):
     items = [(D["repos"], "repositories", t["acc"]), (D["stars"], "stars", t["acc2"]),
              (D["contribs"], "contributions", t["acc3"]), (D["followers"], "followers", t["acc"])]
     W, cw, g = 900, 210, 20
-    css = (".cd{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(14px)}}"
-           ".sw{animation:sw 3.2s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-120px)}100%{transform:translateX(220px)}}")
-    defs = '<clipPath id="cc"><rect width="210" height="104" rx="12"/></clipPath>'
     body = ""
     for i, (v, l, col) in enumerate(items):
         x = i * (cw + g)
-        body += (f'<g class="cd" style="animation-delay:{i*.12}s" transform="translate({x} 0)">'
+        body += (f'<g transform="translate({x} 0)">'
                  f'<rect x=".5" y=".5" width="209" height="103" rx="12" fill="{t["panel"]}" stroke="{t["line"]}"/>'
-                 f'<g clip-path="url(#cc)"><rect class="sw" style="animation-delay:{i*.5}s" x="0" y="98" width="120" height="6" fill="{col}" opacity=".85"/></g>'
                  f'<text x="22" y="56" font-size="38" font-weight="800" fill="{col}">{v}</text>'
                  f'<text x="22" y="82" font-size="13" fill="{t["mut"]}">{l}</text></g>')
-    return svg(W, 108, t, body, css, defs, frame=False)
+    return svg(W, 108, t, body, frame=False)
 
 
 # ------------------------------------------------------------------ language bars
@@ -170,19 +166,19 @@ def stack_bars(c, D, t):
 def projects(c, D, t):
     rs = D["featured"] or D["repo_list"][:3]
     cw, ch, g = 280, 170, 20
-    css = ("@keyframes orbit{to{stroke-dashoffset:-100}}.o{animation:orbit 5s linear infinite}"
-           ".cd{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(14px)}}")
-    defs = grad(t, "pg", 5)
+    css = "@keyframes sh{0%{transform:translateX(-120px) skewX(-20deg)}60%,100%{transform:translateX(400px) skewX(-20deg)}}.sh{animation:sh 9s ease-in-out infinite}"
+    defs = (f'<clipPath id="cl"><rect x="1" y="1" width="{cw-2}" height="{ch-2}" rx="12"/></clipPath>'
+            f'<linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="{t["fg"]}" stop-opacity="0"/>'
+            f'<stop offset=".5" stop-color="{t["fg"]}" stop-opacity=".07"/><stop offset="1" stop-color="{t["fg"]}" stop-opacity="0"/></linearGradient>')
     b = ""
     for i, r in enumerate(rs):
         x = i * (cw + g)
         lang = (r["primaryLanguage"] or {}).get("name", "")
         col = (r["primaryLanguage"] or {}).get("color") or t["mut"]
         lines = textwrap.wrap(r["description"] or "No description yet.", 34)[:3]
-        b += (f'<g class="cd" style="animation-delay:{i*.15}s" transform="translate({x} 0)">'
+        b += (f'<g transform="translate({x} 0)">'
               f'<rect x="1" y="1" width="{cw-2}" height="{ch-2}" rx="12" fill="{t["panel"]}" stroke="{t["line"]}"/>'
-              f'<rect class="o" x="1" y="1" width="{cw-2}" height="{ch-2}" rx="12" fill="none" stroke="url(#pg)" stroke-width="2.2" '
-              f'pathLength="100" stroke-dasharray="14 86" stroke-linecap="round"/>'
+              f'<g clip-path="url(#cl)"><rect class="sh" style="animation-delay:{i*1.5}s" x="0" y="0" width="90" height="{ch}" fill="url(#sg)"/></g>'
               f'<text x="20" y="42" font-size="{16 if len(r["name"]) <= 22 else 13.5}" font-weight="700" fill="{t["fg"]}">{e(r["name"])}</text>')
         for j, ln in enumerate(lines):
             b += f'<text x="20" y="{68+j*19}" font-size="12.5" fill="{t["mut"]}">{e(ln)}</text>'

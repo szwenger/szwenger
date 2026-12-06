@@ -14,7 +14,7 @@ Python · TypeScript · Local AI · Robotics · Frankfurt/Mainz, Germany
 
 | Role fit | Public proof | Momentum |
 |---|---|---|
-| Software / full-stack · Python · TypeScript · Astro | 6 repositories · 0 stars | 607 contributions · 63 active days (12 mo) |
+| Software / full-stack · Python · TypeScript · Astro | 6 repositories · 0 stars | 608 contributions · 64 active days (12 mo) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="stats"></picture>
 

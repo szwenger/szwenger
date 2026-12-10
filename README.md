@@ -28,4 +28,4 @@ I like building things that bridge theory and practice, from RL agents to full l
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" width="100%" alt="footer"></picture></p>
 
-<p align="center"><a href="https://github.com/szwenger">GitHub</a> · <a href="https://galuin.com">galuin.com</a> · <sub>updated 2026-12-09</sub></p>
+<p align="center"><a href="https://github.com/szwenger">GitHub</a> · <a href="https://galuin.com">galuin.com</a> · <sub>updated 2026-12-10</sub></p>
